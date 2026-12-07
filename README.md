@@ -128,6 +128,10 @@ Profiles live under `~/.local/share/agent-profile` by default, or under `$XDG_DA
 
 Use a separate sign-in for each managed profile. The manager stores profile labels and selections in SQLite. The agent CLIs manage their own credentials inside the private profile directories.
 
+## License
+
+Agent Profiles is licensed under the [MIT License](LICENSE).
+
 ## References
 
 - [Antigravity authentication](https://antigravity.google/docs/install?tab=cli) and [Antigravity home isolation](https://github.com/tranquocthong/agy-switcher#how-it-works)
